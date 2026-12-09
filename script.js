@@ -79,6 +79,9 @@
     else window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Project enquiry: ' + d.get('service')) + '&body=' + encodeURIComponent(body);
   });
 
+  /* keyboard browsing: left/right arrows scroll between portfolio filters */
+  var fb=[].slice.call(document.querySelectorAll('.filters button'));
+  document.querySelector('.filters').addEventListener('keydown',function(e){var i=fb.indexOf(document.activeElement);if(i<0)return;if(e.key==='ArrowRight'){fb[(i+1)%fb.length].focus();}if(e.key==='ArrowLeft'){fb[(i-1+fb.length)%fb.length].focus();}});
   $('#yr').textContent = new Date().getFullYear();
   render();
   observe();
