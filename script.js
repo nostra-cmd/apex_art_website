@@ -8,14 +8,15 @@
      Delete the placeholder lines as you add real projects. */
   var PROJECTS = [
     { category: 'Illustration', title: 'Your work here', desc: 'Replace with a finished illustration: add an image, title and short description.', placeholder: true },
+    { category: "Children's Book Artwork", title: "Tino's Loud Thought", desc: 'A story about big feelings and brave ideas. Written and illustrated by Munyaradzi N Butau.', media: 'tinos-loud-thought.webp', alt: "Cover of Tino's Loud Thought: a smiling boy running up a grassy hill holding the string of a yellow kite" },
     { category: 'Explainer Videos', title: 'Your work here', desc: 'Add an .mp4 or poster frame of an explainer you have produced.', placeholder: true },
     { category: 'Graphic Design', title: 'Your work here', desc: 'Posters, invitations, brand assets.', placeholder: true },
-    { category: "Children's Book Artwork", title: 'Your work here', desc: 'A spread or character sheet from a children\'s book.', placeholder: true },
     { category: 'Illustration', title: 'Your work here', desc: 'Another illustration slot.', placeholder: true }
     /* Example real entry:
-    { category: 'Illustration', title: 'Project name', desc: 'One-line description.', media: 'assets/project.webp', alt: 'Describe the image', details: 'Client, year, tools' }
+    { category: 'Illustration', title: 'Project name', desc: 'One-line description.', media: 'project.webp', alt: 'Describe the image', details: 'Client, year, tools' }
     */
   ];
+
 
   var EMAIL = 'apexart@gmail.com', WA = '263784777029';
   var $ = function (s, c) { return (c || document).querySelector(s); };
